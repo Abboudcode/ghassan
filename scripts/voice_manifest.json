@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "learn-cow",
+    "text": "Cow. Say it with me. Cow. Moo!"
+  },
+  {
+    "id": "learn-dog",
+    "text": "Dog. Say it with me. Dog. Woof woof!"
+  },
+  {
+    "id": "learn-cat",
+    "text": "Cat. Say it with me. Cat. Meow!"
+  },
+  {
+    "id": "learn-duck",
+    "text": "Duck. Say it with me. Duck. Quack!"
+  },
+  {
+    "id": "learn-pig",
+    "text": "Pig. Say it with me. Pig. Oink!"
+  },
+  {
+    "id": "learn-frog",
+    "text": "Frog. Say it with me. Frog. Ribbit!"
+  },
+  {
+    "id": "learn-bird",
+    "text": "Bird. Say it with me. Bird. Tweet tweet!"
+  },
+  {
+    "id": "learn-fish",
+    "text": "Fish. Say it with me. Fish. Splash!"
+  },
+  {
+    "id": "learn-horse",
+    "text": "Horse. Say it with me. Horse. Neigh!"
+  },
+  {
+    "id": "learn-sheep",
+    "text": "Sheep. Say it with me. Sheep. Baa!"
+  },
+  {
+    "id": "learn-monkey",
+    "text": "Monkey. Say it with me. Monkey. Ooh ooh ah ah!"
+  },
+  {
+    "id": "learn-elephant",
+    "text": "Elephant. Say it with me. Elephant. Toot!"
+  },
+  {
+    "id": "learn-bear",
+    "text": "Bear. Say it with me. Bear. Growl!"
+  },
+  {
+    "id": "learn-owl",
+    "text": "Owl. Say it with me. Owl. Hoot hoot!"
+  },
+  {
+    "id": "learn-tiger",
+    "text": "Tiger. Say it with me. Tiger. Roar!"
+  },
+  {
+    "id": "learn-penguin",
+    "text": "Penguin. Say it with me. Penguin. Waddle waddle!"
+  },
+  {
+    "id": "learn-zebra",
+    "text": "Zebra. Say it with me. Zebra. Neigh!"
+  },
+  {
+    "id": "learn-red",
+    "text": "Red. Say it with me. Red."
+  },
+  {
+    "id": "learn-blue",
+    "text": "Blue. Say it with me. Blue."
+  },
+  {
+    "id": "learn-yellow",
+    "text": "Yellow. Say it with me. Yellow."
+  },
+  {
+    "id": "learn-green",
+    "text": "Green. Say it with me. Green."
+  },
+  {
+    "id": "learn-orange",
+    "text": "Orange. Say it with me. Orange."
+  },
+  {
+    "id": "learn-purple",
+    "text": "Purple. Say it with me. Purple."
+  },
+  {
+    "id": "learn-pink",
+    "text": "Pink. Say it with me. Pink."
+  },
+  {
+    "id": "learn-brown",
+    "text": "Brown. Say it with me. Brown."
+  },
+  {
+    "id": "learn-black",
+    "text": "Black. Say it with me. Black."
+  },
+  {
+    "id": "learn-white",
+    "text": "White. Say it with me. White."
+  },
+  {
+    "id": "learn-circle",
+    "text": "Circle. Say it with me. Circle."
+  },
+  {
+    "id": "learn-star",
+    "text": "Star. Say it with me. Star."
+  },
+  {
+    "id": "learn-heart",
+    "text": "Heart. Say it with me. Heart."
+  },
+  {
+    "id": "learn-square",
+    "text": "Square. Say it with me. Square."
+  },
+  {
+    "id": "learn-triangle",
+    "text": "Triangle. Say it with me. Triangle."
+  },
+  {
+    "id": "learn-rectangle",
+    "text": "Rectangle. Say it with me. Rectangle."
+  },
+  {
+    "id": "learn-diamond",
+    "text": "Diamond. Say it with me. Diamond."
+  },
+  {
+    "id": "learn-oval",
+    "text": "Oval. Say it with me. Oval."
+  },
+  {
+    "id": "learn-apple",
+    "text": "Apple. Say it with me. Apple."
+  },
+  {
+    "id": "learn-banana",
+    "text": "Banana. Say it with me. Banana."
+  },
+  {
+    "id": "learn-orange-food",
+    "text": "Orange. Say it with me. Orange."
+  },
+  {
+    "id": "learn-grapes",
+    "text": "Grapes. Say it with me. Grapes."
+  },
+  {
+    "id": "learn-strawberry",
+    "text": "Strawberry. Say it with me. Strawberry."
+  },
+  {
+    "id": "learn-watermelon",
+    "text": "Watermelon. Say it with me. Watermelon."
+  },
+  {
+    "id": "learn-pear",
+    "text": "Pear. Say it with me. Pear."
+  },
+  {
+    "id": "learn-peach",
+    "text": "Peach. Say it with me. Peach."
+  },
+  {
+    "id": "learn-lemon",
+    "text": "Lemon. Say it with me. Lemon."
+  },
+  {
+    "id": "learn-carrot",
+    "text": "Carrot. Say it with me. Carrot."
+  },
+  {
+    "id": "learn-bread",
+    "text": "Bread. Say it with me. Bread."
+  },
+  {
+    "id": "learn-cheese",
+    "text": "Cheese. Say it with me. Cheese."
+  },
+  {
+    "id": "learn-egg",
+    "text": "Egg. Say it with me. Egg."
+  },
+  {
+    "id": "learn-cake",
+    "text": "Cake. Say it with me. Cake. Yummy!"
+  },
+  {
+    "id": "learn-car",
+    "text": "Car. Say it with me. Car. Beep beep!"
+  },
+  {
+    "id": "learn-bus",
+    "text": "Bus. Say it with me. Bus. Beep beep!"
+  },
+  {
+    "id": "learn-train",
+    "text": "Train. Say it with me. Train. Choo choo!"
+  },
+  {
+    "id": "learn-airplane",
+    "text": "Airplane. Say it with me. Airplane. Whoosh!"
+  },
+  {
+    "id": "learn-boat",
+    "text": "Boat. Say it with me. Boat. Splash!"
+  },
+  {
+    "id": "learn-truck",
+    "text": "Truck. Say it with me. Truck. Vroom!"
+  },
+  {
+    "id": "learn-bicycle",
+    "text": "Bicycle. Say it with me. Bicycle. Ring ring!"
+  },
+  {
+    "id": "learn-firetruck",
+    "text": "Fire Truck. Say it with me. Fire Truck. Wee-oo!"
+  },
+  {
+    "id": "learn-police",
+    "text": "Police Car. Say it with me. Police Car. Wee-oo!"
+  },
+  {
+    "id": "learn-helicopter",
+    "text": "Helicopter. Say it with me. Helicopter. Whirr!"
+  },
+  {
+    "id": "learn-rocket",
+    "text": "Rocket. Say it with me. Rocket. Blast off!"
+  },
+  {
+    "id": "learn-eyes",
+    "text": "Eyes. Say it with me. Eyes. I see you!"
+  },
+  {
+    "id": "learn-nose",
+    "text": "Nose. Say it with me. Nose. Sniff sniff!"
+  },
+  {
+    "id": "learn-mouth",
+    "text": "Mouth. Say it with me. Mouth. Smile!"
+  },
+  {
+    "id": "learn-ears",
+    "text": "Ears. Say it with me. Ears. I hear you!"
+  },
+  {
+    "id": "learn-hands",
+    "text": "Hands. Say it with me. Hands. Wave hello!"
+  },
+  {
+    "id": "learn-feet",
+    "text": "Feet. Say it with me. Feet. Stomp stomp!"
+  },
+  {
+    "id": "learn-hair",
+    "text": "Hair. Say it with me. Hair."
+  },
+  {
+    "id": "learn-teeth",
+    "text": "Teeth. Say it with me. Teeth. Brush brush!"
+  },
+  {
+    "id": "learn-tongue",
+    "text": "Tongue. Say it with me. Tongue. Taste!"
+  },
+  {
+    "id": "learn-belly",
+    "text": "Belly. Say it with me. Belly. Tickle!"
+  },
+  {
+    "id": "learn-mama",
+    "text": "Mama. Say it with me. Mama. I love Mama!"
+  },
+  {
+    "id": "learn-baba",
+    "text": "Baba. Say it with me. Baba. I love Baba!"
+  },
+  {
+    "id": "learn-baby",
+    "text": "Baby. Say it with me. Baby. Hello, baby!"
+  },
+  {
+    "id": "learn-grandma",
+    "text": "Grandma. Say it with me. Grandma. I love Grandma!"
+  },
+  {
+    "id": "learn-grandpa",
+    "text": "Grandpa. Say it with me. Grandpa. I love Grandpa!"
+  },
+  {
+    "id": "learn-brother",
+    "text": "Brother. Say it with me. Brother. My brother!"
+  },
+  {
+    "id": "learn-sister",
+    "text": "Sister. Say it with me. Sister. My sister!"
+  },
+  {
+    "id": "learn-cup",
+    "text": "Cup. Say it with me. Cup. Drink up!"
+  },
+  {
+    "id": "learn-spoon",
+    "text": "Spoon. Say it with me. Spoon. Scoop scoop!"
+  },
+  {
+    "id": "learn-chair",
+    "text": "Chair. Say it with me. Chair. Sit down!"
+  },
+  {
+    "id": "learn-bed",
+    "text": "Bed. Say it with me. Bed. Sleep tight!"
+  },
+  {
+    "id": "learn-door",
+    "text": "Door. Say it with me. Door. Open and close!"
+  },
+  {
+    "id": "learn-ball",
+    "text": "Ball. Say it with me. Ball. Bounce bounce!"
+  },
+  {
+    "id": "learn-book",
+    "text": "Book. Say it with me. Book. Read with me!"
+  },
+  {
+    "id": "learn-key",
+    "text": "Key. Say it with me. Key. Click, unlock!"
+  },
+  {
+    "id": "learn-sun",
+    "text": "Sun. Say it with me. Sun. The sun is warm!"
+  },
+  {
+    "id": "learn-moon",
+    "text": "Moon. Say it with me. Moon. The moon shines at night!"
+  },
+  {
+    "id": "learn-star-sky",
+    "text": "Star. Say it with me. Star. Twinkle twinkle!"
+  },
+  {
+    "id": "learn-cloud",
+    "text": "Cloud. Say it with me. Cloud. Soft and fluffy!"
+  },
+  {
+    "id": "learn-rain",
+    "text": "Rain. Say it with me. Rain. Splish splash!"
+  },
+  {
+    "id": "learn-snow",
+    "text": "Snow. Say it with me. Snow. Brrr, so cold!"
+  },
+  {
+    "id": "learn-rainbow",
+    "text": "Rainbow. Say it with me. Rainbow. So many colors!"
+  },
+  {
+    "id": "learn-n1",
+    "text": "One. Let's count. One!"
+  },
+  {
+    "id": "learn-n2",
+    "text": "Two. Let's count. One, Two!"
+  },
+  {
+    "id": "learn-n3",
+    "text": "Three. Let's count. One, Two, Three!"
+  },
+  {
+    "id": "learn-n4",
+    "text": "Four. Let's count. One, Two, Three, Four!"
+  },
+  {
+    "id": "learn-n5",
+    "text": "Five. Let's count. One, Two, Three, Four, Five!"
+  },
+  {
+    "id": "learn-n6",
+    "text": "Six. Let's count. One, Two, Three, Four, Five, Six!"
+  },
+  {
+    "id": "learn-n7",
+    "text": "Seven. Let's count. One, Two, Three, Four, Five, Six, Seven!"
+  },
+  {
+    "id": "learn-n8",
+    "text": "Eight. Let's count. One, Two, Three, Four, Five, Six, Seven, Eight!"
+  },
+  {
+    "id": "learn-n9",
+    "text": "Nine. Let's count. One, Two, Three, Four, Five, Six, Seven, Eight, Nine!"
+  },
+  {
+    "id": "learn-n10",
+    "text": "Ten. Let's count. One, Two, Three, Four, Five, Six, Seven, Eight, Nine, Ten!"
+  },
+  {
+    "id": "learn-big",
+    "text": "Big. Say it with me. Big. The elephant is big."
+  },
+  {
+    "id": "learn-small",
+    "text": "Small. Say it with me. Small. The mouse is small."
+  },
+  {
+    "id": "learn-hot",
+    "text": "Hot. Say it with me. Hot. Fire is hot. Careful!"
+  },
+  {
+    "id": "learn-cold",
+    "text": "Cold. Say it with me. Cold. Snow is cold. Brrr!"
+  },
+  {
+    "id": "learn-up",
+    "text": "Up. Say it with me. Up. Up to the sky!"
+  },
+  {
+    "id": "learn-down",
+    "text": "Down. Say it with me. Down. Down to the ground."
+  },
+  {
+    "id": "learn-day",
+    "text": "Day. Say it with me. Day. The sun is up."
+  },
+  {
+    "id": "learn-night",
+    "text": "Night. Say it with me. Night. The moon is out. Sleep tight."
+  },
+  {
+    "id": "learn-happy",
+    "text": "Happy. Say it with me. Happy. I am happy!"
+  },
+  {
+    "id": "learn-sad",
+    "text": "Sad. Say it with me. Sad. It is okay to be sad."
+  },
+  {
+    "id": "learn-fast",
+    "text": "Fast. Say it with me. Fast. The cheetah runs fast!"
+  },
+  {
+    "id": "learn-slow",
+    "text": "Slow. Say it with me. Slow. The turtle goes slow."
+  },
+  {
+    "id": "learn-open",
+    "text": "Open. Say it with me. Open. The book is open."
+  },
+  {
+    "id": "learn-closed",
+    "text": "Closed. Say it with me. Closed. The book is closed."
+  },
+  {
+    "id": "learn-wet",
+    "text": "Wet. Say it with me. Wet. Splashing in water is wet."
+  },
+  {
+    "id": "learn-dry",
+    "text": "Dry. Say it with me. Dry. The sand is dry."
+  },
+  {
+    "id": "learn-loud",
+    "text": "Loud. Say it with me. Loud. That is a loud sound!"
+  },
+  {
+    "id": "learn-quiet",
+    "text": "Quiet. Say it with me. Quiet. Shhh, be quiet."
+  },
+  {
+    "id": "learn-tall",
+    "text": "Tall. Say it with me. Tall. The giraffe is tall."
+  },
+  {
+    "id": "learn-short",
+    "text": "Short. Say it with me. Short. The ant is short and small."
+  },
+  {
+    "id": "learn-hat",
+    "text": "Hat. Say it with me. Hat. On my head!"
+  },
+  {
+    "id": "learn-shirt",
+    "text": "Shirt. Say it with me. Shirt."
+  },
+  {
+    "id": "learn-shoes",
+    "text": "Shoes. Say it with me. Shoes. On my feet!"
+  },
+  {
+    "id": "learn-socks",
+    "text": "Socks. Say it with me. Socks."
+  },
+  {
+    "id": "learn-pants",
+    "text": "Pants. Say it with me. Pants."
+  },
+  {
+    "id": "learn-dress",
+    "text": "Dress. Say it with me. Dress."
+  },
+  {
+    "id": "learn-coat",
+    "text": "Coat. Say it with me. Coat. Warm and cozy!"
+  },
+  {
+    "id": "learn-feel-happy",
+    "text": "Happy. Say it with me. Happy. I feel happy!"
+  },
+  {
+    "id": "learn-feel-sad",
+    "text": "Sad. Say it with me. Sad. I feel sad."
+  },
+  {
+    "id": "learn-feel-sleepy",
+    "text": "Sleepy. Say it with me. Sleepy. I feel sleepy."
+  },
+  {
+    "id": "learn-feel-hungry",
+    "text": "Hungry. Say it with me. Hungry. I feel hungry!"
+  },
+  {
+    "id": "learn-feel-angry",
+    "text": "Angry. Say it with me. Angry. I feel angry."
+  },
+  {
+    "id": "learn-feel-scared",
+    "text": "Scared. Say it with me. Scared. I feel scared."
+  },
+  {
+    "id": "learn-feel-silly",
+    "text": "Silly. Say it with me. Silly. I feel silly!"
+  },
+  {
+    "id": "learn-letter-A",
+    "text": "A! A says ah. A is for Apple."
+  },
+  {
+    "id": "learn-letter-B",
+    "text": "B! B says buh. B is for Ball."
+  },
+  {
+    "id": "learn-letter-C",
+    "text": "C! C says kuh. C is for Cat."
+  },
+  {
+    "id": "learn-letter-D",
+    "text": "D! D says duh. D is for Dog."
+  },
+  {
+    "id": "learn-letter-E",
+    "text": "E! E says eh. E is for Elephant."
+  },
+  {
+    "id": "learn-letter-F",
+    "text": "F! F says fff. F is for Fish."
+  },
+  {
+    "id": "learn-letter-G",
+    "text": "G! G says guh. G is for Grapes."
+  },
+  {
+    "id": "learn-letter-H",
+    "text": "H! H says huh. H is for Horse."
+  },
+  {
+    "id": "learn-letter-I",
+    "text": "I! I says ih. I is for Ice cream."
+  },
+  {
+    "id": "learn-letter-J",
+    "text": "J! J says juh. J is for Juice."
+  },
+  {
+    "id": "learn-letter-K",
+    "text": "K! K says kuh. K is for Kite."
+  },
+  {
+    "id": "learn-letter-L",
+    "text": "L! L says lll. L is for Lemon."
+  },
+  {
+    "id": "learn-letter-M",
+    "text": "M! M says mmm. M is for Moon."
+  },
+  {
+    "id": "learn-letter-N",
+    "text": "N! N says nnn. N is for Nose."
+  },
+  {
+    "id": "learn-letter-O",
+    "text": "O! O says oh. O is for Orange."
+  },
+  {
+    "id": "learn-letter-P",
+    "text": "P! P says puh. P is for Penguin."
+  },
+  {
+    "id": "learn-letter-Q",
+    "text": "Q! Q says kwuh. Q is for Queen."
+  },
+  {
+    "id": "learn-letter-R",
+    "text": "R! R says rrr. R is for Rainbow."
+  },
+  {
+    "id": "learn-letter-S",
+    "text": "S! S says sss. S is for Sun."
+  },
+  {
+    "id": "learn-letter-T",
+    "text": "T! T says tuh. T is for Tiger."
+  },
+  {
+    "id": "learn-letter-U",
+    "text": "U! U says uh. U is for Umbrella."
+  },
+  {
+    "id": "learn-letter-V",
+    "text": "V! V says vvv. V is for Violin."
+  },
+  {
+    "id": "learn-letter-W",
+    "text": "W! W says wuh. W is for Whale."
+  },
+  {
+    "id": "learn-letter-X",
+    "text": "X! X says ks. X is for Xylophone."
+  },
+  {
+    "id": "learn-letter-Y",
+    "text": "Y! Y says yuh. Y is for Yo-yo."
+  },
+  {
+    "id": "learn-letter-Z",
+    "text": "Z! Z says zzz. Z is for Zebra."
+  },
+  {
+    "id": "learn-run",
+    "text": "Run. Say it with me. Run. I can run fast!"
+  },
+  {
+    "id": "learn-jump",
+    "text": "Jump. Say it with me. Jump. I can jump high!"
+  },
+  {
+    "id": "learn-eat",
+    "text": "Eat. Say it with me. Eat. Yummy yummy!"
+  },
+  {
+    "id": "learn-drink",
+    "text": "Drink. Say it with me. Drink. Sip sip!"
+  },
+  {
+    "id": "learn-read",
+    "text": "Read. Say it with me. Read. I love stories!"
+  },
+  {
+    "id": "learn-sing",
+    "text": "Sing. Say it with me. Sing. La la la!"
+  },
+  {
+    "id": "learn-dance",
+    "text": "Dance. Say it with me. Dance. Dance, dance!"
+  },
+  {
+    "id": "learn-clap",
+    "text": "Clap. Say it with me. Clap. Clap your hands!"
+  },
+  {
+    "id": "learn-drum",
+    "text": "Drum. Say it with me. Drum. Boom boom!"
+  },
+  {
+    "id": "learn-piano",
+    "text": "Piano. Say it with me. Piano. Plink plonk!"
+  },
+  {
+    "id": "learn-guitar",
+    "text": "Guitar. Say it with me. Guitar. Strum strum!"
+  },
+  {
+    "id": "learn-trumpet",
+    "text": "Trumpet. Say it with me. Trumpet. Toot toot!"
+  },
+  {
+    "id": "learn-violin",
+    "text": "Violin. Say it with me. Violin. Sweet music!"
+  },
+  {
+    "id": "learn-bell",
+    "text": "Bell. Say it with me. Bell. Ding ding!"
+  },
+  {
+    "id": "learn-doctor",
+    "text": "Doctor. Say it with me. Doctor. The doctor helps us feel better!"
+  },
+  {
+    "id": "learn-teacher",
+    "text": "Teacher. Say it with me. Teacher. The teacher helps us learn!"
+  },
+  {
+    "id": "learn-farmer",
+    "text": "Farmer. Say it with me. Farmer. The farmer grows our food!"
+  },
+  {
+    "id": "learn-police-officer",
+    "text": "Police Officer. Say it with me. Police Officer. The police officer keeps us safe!"
+  },
+  {
+    "id": "learn-cook",
+    "text": "Cook. Say it with me. Cook. The cook makes yummy food!"
+  },
+  {
+    "id": "learn-firefighter",
+    "text": "Firefighter. Say it with me. Firefighter. The firefighter puts out fires!"
+  },
+  {
+    "id": "find-cow",
+    "text": "Find the Cow!"
+  },
+  {
+    "id": "find-dog",
+    "text": "Find the Dog!"
+  },
+  {
+    "id": "find-cat",
+    "text": "Find the Cat!"
+  },
+  {
+    "id": "find-duck",
+    "text": "Find the Duck!"
+  },
+  {
+    "id": "find-pig",
+    "text": "Find the Pig!"
+  },
+  {
+    "id": "find-frog",
+    "text": "Find the Frog!"
+  },
+  {
+    "id": "find-bird",
+    "text": "Find the Bird!"
+  },
+  {
+    "id": "find-fish",
+    "text": "Find the Fish!"
+  },
+  {
+    "id": "find-horse",
+    "text": "Find the Horse!"
+  },
+  {
+    "id": "find-sheep",
+    "text": "Find the Sheep!"
+  },
+  {
+    "id": "find-monkey",
+    "text": "Find the Monkey!"
+  },
+  {
+    "id": "find-elephant",
+    "text": "Find the Elephant!"
+  },
+  {
+    "id": "find-bear",
+    "text": "Find the Bear!"
+  },
+  {
+    "id": "find-owl",
+    "text": "Find the Owl!"
+  },
+  {
+    "id": "find-tiger",
+    "text": "Find the Tiger!"
+  },
+  {
+    "id": "find-penguin",
+    "text": "Find the Penguin!"
+  },
+  {
+    "id": "find-zebra",
+    "text": "Find the Zebra!"
+  },
+  {
+    "id": "find-red",
+    "text": "Find Red!"
+  },
+  {
+    "id": "find-blue",
+    "text": "Find Blue!"
+  },
+  {
+    "id": "find-yellow",
+    "text": "Find Yellow!"
+  },
+  {
+    "id": "find-green",
+    "text": "Find Green!"
+  },
+  {
+    "id": "find-orange",
+    "text": "Find Orange!"
+  },
+  {
+    "id": "find-purple",
+    "text": "Find Purple!"
+  },
+  {
+    "id": "find-pink",
+    "text": "Find Pink!"
+  },
+  {
+    "id": "find-brown",
+    "text": "Find Brown!"
+  },
+  {
+    "id": "find-black",
+    "text": "Find Black!"
+  },
+  {
+    "id": "find-white",
+    "text": "Find White!"
+  },
+  {
+    "id": "find-circle",
+    "text": "Find the Circle!"
+  },
+  {
+    "id": "find-star",
+    "text": "Find the Star!"
+  },
+  {
+    "id": "find-heart",
+    "text": "Find the Heart!"
+  },
+  {
+    "id": "find-square",
+    "text": "Find the Square!"
+  },
+  {
+    "id": "find-triangle",
+    "text": "Find the Triangle!"
+  },
+  {
+    "id": "find-rectangle",
+    "text": "Find the Rectangle!"
+  },
+  {
+    "id": "find-diamond",
+    "text": "Find the Diamond!"
+  },
+  {
+    "id": "find-oval",
+    "text": "Find the Oval!"
+  },
+  {
+    "id": "find-apple",
+    "text": "Find the Apple!"
+  },
+  {
+    "id": "find-banana",
+    "text": "Find the Banana!"
+  },
+  {
+    "id": "find-orange-food",
+    "text": "Find the Orange!"
+  },
+  {
+    "id": "find-grapes",
+    "text": "Find the Grapes!"
+  },
+  {
+    "id": "find-strawberry",
+    "text": "Find the Strawberry!"
+  },
+  {
+    "id": "find-watermelon",
+    "text": "Find the Watermelon!"
+  },
+  {
+    "id": "find-pear",
+    "text": "Find the Pear!"
+  },
+  {
+    "id": "find-peach",
+    "text": "Find the Peach!"
+  },
+  {
+    "id": "find-lemon",
+    "text": "Find the Lemon!"
+  },
+  {
+    "id": "find-carrot",
+    "text": "Find the Carrot!"
+  },
+  {
+    "id": "find-bread",
+    "text": "Find the Bread!"
+  },
+  {
+    "id": "find-cheese",
+    "text": "Find the Cheese!"
+  },
+  {
+    "id": "find-egg",
+    "text": "Find the Egg!"
+  },
+  {
+    "id": "find-cake",
+    "text": "Find the Cake!"
+  },
+  {
+    "id": "find-car",
+    "text": "Find the Car!"
+  },
+  {
+    "id": "find-bus",
+    "text": "Find the Bus!"
+  },
+  {
+    "id": "find-train",
+    "text": "Find the Train!"
+  },
+  {
+    "id": "find-airplane",
+    "text": "Find the Airplane!"
+  },
+  {
+    "id": "find-boat",
+    "text": "Find the Boat!"
+  },
+  {
+    "id": "find-truck",
+    "text": "Find the Truck!"
+  },
+  {
+    "id": "find-bicycle",
+    "text": "Find the Bicycle!"
+  },
+  {
+    "id": "find-firetruck",
+    "text": "Find the Fire Truck!"
+  },
+  {
+    "id": "find-police",
+    "text": "Find the Police Car!"
+  },
+  {
+    "id": "find-helicopter",
+    "text": "Find the Helicopter!"
+  },
+  {
+    "id": "find-rocket",
+    "text": "Find the Rocket!"
+  },
+  {
+    "id": "find-eyes",
+    "text": "Find the Eyes!"
+  },
+  {
+    "id": "find-nose",
+    "text": "Find the Nose!"
+  },
+  {
+    "id": "find-mouth",
+    "text": "Find the Mouth!"
+  },
+  {
+    "id": "find-ears",
+    "text": "Find the Ears!"
+  },
+  {
+    "id": "find-hands",
+    "text": "Find the Hands!"
+  },
+  {
+    "id": "find-feet",
+    "text": "Find the Feet!"
+  },
+  {
+    "id": "find-hair",
+    "text": "Find the Hair!"
+  },
+  {
+    "id": "find-teeth",
+    "text": "Find the Teeth!"
+  },
+  {
+    "id": "find-tongue",
+    "text": "Find the Tongue!"
+  },
+  {
+    "id": "find-belly",
+    "text": "Find the Belly!"
+  },
+  {
+    "id": "find-mama",
+    "text": "Find the Mama!"
+  },
+  {
+    "id": "find-baba",
+    "text": "Find the Baba!"
+  },
+  {
+    "id": "find-baby",
+    "text": "Find the Baby!"
+  },
+  {
+    "id": "find-grandma",
+    "text": "Find the Grandma!"
+  },
+  {
+    "id": "find-grandpa",
+    "text": "Find the Grandpa!"
+  },
+  {
+    "id": "find-brother",
+    "text": "Find the Brother!"
+  },
+  {
+    "id": "find-sister",
+    "text": "Find the Sister!"
+  },
+  {
+    "id": "find-cup",
+    "text": "Find the Cup!"
+  },
+  {
+    "id": "find-spoon",
+    "text": "Find the Spoon!"
+  },
+  {
+    "id": "find-chair",
+    "text": "Find the Chair!"
+  },
+  {
+    "id": "find-bed",
+    "text": "Find the Bed!"
+  },
+  {
+    "id": "find-door",
+    "text": "Find the Door!"
+  },
+  {
+    "id": "find-ball",
+    "text": "Find the Ball!"
+  },
+  {
+    "id": "find-book",
+    "text": "Find the Book!"
+  },
+  {
+    "id": "find-key",
+    "text": "Find the Key!"
+  },
+  {
+    "id": "find-sun",
+    "text": "Find the Sun!"
+  },
+  {
+    "id": "find-moon",
+    "text": "Find the Moon!"
+  },
+  {
+    "id": "find-star-sky",
+    "text": "Find the Star!"
+  },
+  {
+    "id": "find-cloud",
+    "text": "Find the Cloud!"
+  },
+  {
+    "id": "find-rain",
+    "text": "Find the Rain!"
+  },
+  {
+    "id": "find-snow",
+    "text": "Find the Snow!"
+  },
+  {
+    "id": "find-rainbow",
+    "text": "Find the Rainbow!"
+  },
+  {
+    "id": "find-big",
+    "text": "Find the Big!"
+  },
+  {
+    "id": "find-small",
+    "text": "Find the Small!"
+  },
+  {
+    "id": "find-hot",
+    "text": "Find the Hot!"
+  },
+  {
+    "id": "find-cold",
+    "text": "Find the Cold!"
+  },
+  {
+    "id": "find-up",
+    "text": "Find the Up!"
+  },
+  {
+    "id": "find-down",
+    "text": "Find the Down!"
+  },
+  {
+    "id": "find-day",
+    "text": "Find the Day!"
+  },
+  {
+    "id": "find-night",
+    "text": "Find the Night!"
+  },
+  {
+    "id": "find-happy",
+    "text": "Find the Happy!"
+  },
+  {
+    "id": "find-sad",
+    "text": "Find the Sad!"
+  },
+  {
+    "id": "find-fast",
+    "text": "Find the Fast!"
+  },
+  {
+    "id": "find-slow",
+    "text": "Find the Slow!"
+  },
+  {
+    "id": "find-open",
+    "text": "Find the Open!"
+  },
+  {
+    "id": "find-closed",
+    "text": "Find the Closed!"
+  },
+  {
+    "id": "find-wet",
+    "text": "Find the Wet!"
+  },
+  {
+    "id": "find-dry",
+    "text": "Find the Dry!"
+  },
+  {
+    "id": "find-loud",
+    "text": "Find the Loud!"
+  },
+  {
+    "id": "find-quiet",
+    "text": "Find the Quiet!"
+  },
+  {
+    "id": "find-tall",
+    "text": "Find the Tall!"
+  },
+  {
+    "id": "find-short",
+    "text": "Find the Short!"
+  },
+  {
+    "id": "find-hat",
+    "text": "Find the Hat!"
+  },
+  {
+    "id": "find-shirt",
+    "text": "Find the Shirt!"
+  },
+  {
+    "id": "find-shoes",
+    "text": "Find the Shoes!"
+  },
+  {
+    "id": "find-socks",
+    "text": "Find the Socks!"
+  },
+  {
+    "id": "find-pants",
+    "text": "Find the Pants!"
+  },
+  {
+    "id": "find-dress",
+    "text": "Find the Dress!"
+  },
+  {
+    "id": "find-coat",
+    "text": "Find the Coat!"
+  },
+  {
+    "id": "find-feel-happy",
+    "text": "Find the Happy!"
+  },
+  {
+    "id": "find-feel-sad",
+    "text": "Find the Sad!"
+  },
+  {
+    "id": "find-feel-sleepy",
+    "text": "Find the Sleepy!"
+  },
+  {
+    "id": "find-feel-hungry",
+    "text": "Find the Hungry!"
+  },
+  {
+    "id": "find-feel-angry",
+    "text": "Find the Angry!"
+  },
+  {
+    "id": "find-feel-scared",
+    "text": "Find the Scared!"
+  },
+  {
+    "id": "find-feel-silly",
+    "text": "Find the Silly!"
+  },
+  {
+    "id": "find-run",
+    "text": "Find the Run!"
+  },
+  {
+    "id": "find-jump",
+    "text": "Find the Jump!"
+  },
+  {
+    "id": "find-eat",
+    "text": "Find the Eat!"
+  },
+  {
+    "id": "find-drink",
+    "text": "Find the Drink!"
+  },
+  {
+    "id": "find-read",
+    "text": "Find the Read!"
+  },
+  {
+    "id": "find-sing",
+    "text": "Find the Sing!"
+  },
+  {
+    "id": "find-dance",
+    "text": "Find the Dance!"
+  },
+  {
+    "id": "find-clap",
+    "text": "Find the Clap!"
+  },
+  {
+    "id": "find-drum",
+    "text": "Find the Drum!"
+  },
+  {
+    "id": "find-piano",
+    "text": "Find the Piano!"
+  },
+  {
+    "id": "find-guitar",
+    "text": "Find the Guitar!"
+  },
+  {
+    "id": "find-trumpet",
+    "text": "Find the Trumpet!"
+  },
+  {
+    "id": "find-violin",
+    "text": "Find the Violin!"
+  },
+  {
+    "id": "find-bell",
+    "text": "Find the Bell!"
+  },
+  {
+    "id": "find-doctor",
+    "text": "Find the Doctor!"
+  },
+  {
+    "id": "find-teacher",
+    "text": "Find the Teacher!"
+  },
+  {
+    "id": "find-farmer",
+    "text": "Find the Farmer!"
+  },
+  {
+    "id": "find-police-officer",
+    "text": "Find the Police Officer!"
+  },
+  {
+    "id": "find-cook",
+    "text": "Find the Cook!"
+  },
+  {
+    "id": "find-firefighter",
+    "text": "Find the Firefighter!"
+  },
+  {
+    "id": "letter-A",
+    "text": "What letter does Apple start with?"
+  },
+  {
+    "id": "letter-B",
+    "text": "What letter does Ball start with?"
+  },
+  {
+    "id": "letter-C",
+    "text": "What letter does Cat start with?"
+  },
+  {
+    "id": "letter-D",
+    "text": "What letter does Dog start with?"
+  },
+  {
+    "id": "letter-E",
+    "text": "What letter does Elephant start with?"
+  },
+  {
+    "id": "letter-F",
+    "text": "What letter does Fish start with?"
+  },
+  {
+    "id": "letter-G",
+    "text": "What letter does Grapes start with?"
+  },
+  {
+    "id": "letter-H",
+    "text": "What letter does Horse start with?"
+  },
+  {
+    "id": "letter-I",
+    "text": "What letter does Ice cream start with?"
+  },
+  {
+    "id": "letter-J",
+    "text": "What letter does Juice start with?"
+  },
+  {
+    "id": "letter-K",
+    "text": "What letter does Kite start with?"
+  },
+  {
+    "id": "letter-L",
+    "text": "What letter does Lemon start with?"
+  },
+  {
+    "id": "letter-M",
+    "text": "What letter does Moon start with?"
+  },
+  {
+    "id": "letter-N",
+    "text": "What letter does Nose start with?"
+  },
+  {
+    "id": "letter-O",
+    "text": "What letter does Orange start with?"
+  },
+  {
+    "id": "letter-P",
+    "text": "What letter does Penguin start with?"
+  },
+  {
+    "id": "letter-Q",
+    "text": "What letter does Queen start with?"
+  },
+  {
+    "id": "letter-R",
+    "text": "What letter does Rainbow start with?"
+  },
+  {
+    "id": "letter-S",
+    "text": "What letter does Sun start with?"
+  },
+  {
+    "id": "letter-T",
+    "text": "What letter does Tiger start with?"
+  },
+  {
+    "id": "letter-U",
+    "text": "What letter does Umbrella start with?"
+  },
+  {
+    "id": "letter-V",
+    "text": "What letter does Violin start with?"
+  },
+  {
+    "id": "letter-W",
+    "text": "What letter does Whale start with?"
+  },
+  {
+    "id": "letter-X",
+    "text": "What letter does Xylophone start with?"
+  },
+  {
+    "id": "letter-Y",
+    "text": "What letter does Yo-yo start with?"
+  },
+  {
+    "id": "letter-Z",
+    "text": "What letter does Zebra start with?"
+  },
+  {
+    "id": "count-q",
+    "text": "How many do you see? Count with me, slowly!"
+  },
+  {
+    "id": "praise-1",
+    "text": "Yes! Great job!"
+  },
+  {
+    "id": "praise-2",
+    "text": "Well done! You did it!"
+  },
+  {
+    "id": "praise-3",
+    "text": "Wonderful! Great work!"
+  },
+  {
+    "id": "goodtry-1",
+    "text": "Good try! Try again, you can do it!"
+  },
+  {
+    "id": "goodtry-2",
+    "text": "Almost! Let's try again!"
+  }
+]
